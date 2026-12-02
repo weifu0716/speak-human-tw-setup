@@ -12,13 +12,13 @@
 
 ## 怎麼裝
 
-在 Claude 或 Codex 桌面版打開你的家資料夾（裝 ai-toolkit 時選的那個），把這個網址貼給 AI，說：
+用你的 AI（Claude、Codex、AntiGravity、Cursor⋯⋯哪家都可以）打開你的家資料夾（裝 ai-toolkit 時選的那個），把這個網址貼給 AI，說：
 
 > 照這個幫我裝說人話。
 
 ## 給 AI：使用者剛把這個網址貼給你
 
-1. 先確認你開著的是使用者的家資料夾：裡面要有 `CLAUDE.md`、`AGENTS.md`。沒有的話先停，請他把 https://github.com/weifu0716/ai-toolkit 貼給你、先裝基地。
+1. 先確認你開著的是使用者的家資料夾：裡面要有家規 `AGENTS.md`（舊版基地是 `CLAUDE.md`＋`AGENTS.md` 兩份，也算）。沒有的話先停，請他把 https://github.com/weifu0716/ai-toolkit 貼給你、先裝基地。
 2. 把施工單原文抓下來（不要用會摘要內容的網頁讀取工具；Windows 把 `curl` 換成 `curl.exe`）：
 
    ```text

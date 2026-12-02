@@ -13,7 +13,7 @@
 
 ## 需要先有什麼
 
-- ai-toolkit 基本包的工具 1（基地）：要有家規（`CLAUDE.md`、`AGENTS.md`），才能把「對外文字先過一次」寫進去。沒有的話先停，請使用者把 https://github.com/weifu0716/ai-toolkit 貼給你、先裝基地
+- ai-toolkit 基本包的工具 1（基地）：要有家規（`AGENTS.md`），才能把「對外文字先過一次」寫進去。沒有的話先停，請使用者把 https://github.com/weifu0716/ai-toolkit 貼給你、先裝基地
 
 ## 施工步驟（給 AI 照做）
 
@@ -56,11 +56,11 @@ curl -fsSL --create-dirs -o ~/.claude/skills/speak-human-tw/references/examples.
 
 裝完自己確認：`SKILL.md` 在、`references/` 裡有 6 個檔、打開看中文正常（不是亂碼、不是 404 頁面）。
 
-> 用 Codex 的人也裝在同一個位置。Codex 不一定會自動找到這裡，所以下一步的家規會直接寫出檔案路徑，兩邊都讀得到同一份。
+> 用 Claude 以外的 AI（Codex、AntiGravity、Cursor⋯⋯）也裝在同一個位置。它們不一定會自動找到這裡，所以下一步的家規會直接寫出檔案路徑，換哪家 AI 都讀得到同一份。
 
 ### 3. 接進家規
 
-在 `CLAUDE.md` 和 `AGENTS.md` **都**加這一段（兩份保持一樣）。`<路徑>` 換成上一步實際裝好的完整路徑，例如 `C:\Users\Amy\.claude\skills\speak-human-tw\SKILL.md`：
+在家規正本 `AGENTS.md` 加這一段（`CLAUDE.md`、`GEMINI.md` 是指向它的入口檔，不用動。舊版基地的 `CLAUDE.md` 如果還是一份完整家規，兩份都加，並提醒使用者之後「更新工具包」就會合成一份）。`<路徑>` 換成上一步實際裝好的完整路徑，例如 `C:\Users\Amy\.claude\skills\speak-human-tw\SKILL.md`：
 
 ```markdown
 ## 寫給別人看的文字
@@ -114,7 +114,7 @@ curl -fsSL --create-dirs -o ~/.claude/skills/speak-human-tw/references/examples.
 2. 清單裡有抓到「運營」要改「營運」、半形逗號要改全形
 3. 回它「全部照改」，拿到改寫版；改寫版沒有自己多編出原文沒有的事實（例如憑空多出一個數字或店名），編不出來的地方有標「（需作者補充）」
 
-在 Codex 測，如果它沒反應，直接說「照家規裡說人話的規則檢查這段」；還是不行，檢查家規裡的路徑對不對。
+用 Claude 以外的 AI 測，如果它沒反應，直接說「照家規裡說人話的規則檢查這段」；還是不行，檢查家規裡的路徑對不對。
 
 三件都過 → 裝好了。
 
